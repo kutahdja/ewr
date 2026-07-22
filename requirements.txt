@@ -1,0 +1,5 @@
+# Grok (xAI) farm — self-contained dependencies (PINNED)
+cloakbrowser==0.3.32
+curl_cffi==0.15.0
+Faker==40.21.0
+playwright==1.60.0

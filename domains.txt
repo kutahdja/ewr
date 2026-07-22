@@ -1,0 +1,4 @@
+# Catch-all domains (one per line). Lines starting with # are ignored.
+# Each signup uses <random>@<domain> and the verification mail lands in your
+# Gmail catch-all mailbox (see .env). Add your own domains below.
+example.com

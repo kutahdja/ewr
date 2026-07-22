@@ -1,0 +1,11 @@
+# Proxy pool (one per line). Used for the pure-HTTP OAuth/provision steps with
+# sequential rotation (no reuse until the pool is exhausted) + rotate-on-CF-block.
+# The signup BROWSER uses your HOME IP by default; pass --proxy-browser to route it too.
+#
+# Accepted formats (auto-normalized):
+#   user:pass@host:port
+#   host:port@user:pass
+#   http://user:pass@host:port
+#   host:port
+#
+# RESIDENTIAL proxies recommended for grok.com (data-center IPs are often CF-blocked).
